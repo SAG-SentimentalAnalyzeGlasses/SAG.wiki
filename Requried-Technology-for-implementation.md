@@ -11,7 +11,7 @@
 > -	**Model.h5**
 
 >      Can do preprocessing of text data and analyze emotions
-> -	**Image 모델**
+> -	**model300.tflite**
 
 >      Can crop the face and analyze emotions
 
