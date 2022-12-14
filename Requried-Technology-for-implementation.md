@@ -21,9 +21,9 @@
 > Receive text data from app and send the result
 
 ### Api
+> Google STT
 
 ### Files
-> 각 파일 이름과 간단한 설명
 > -	CameraActivity.java
 
 >      Get image from camera in real time & record speech
